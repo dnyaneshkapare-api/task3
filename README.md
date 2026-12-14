@@ -552,9 +552,3 @@ aggregation, joins, subqueries, views, and indexing. These skills form a
 useful foundation for database management, data analysis, and backend
 application development.
 
-------------------------------------------------------------------------
-
-**Project:** Task 3 -- SQL for Data Analysis\
-**Database:** `Ecommerce_SQL_Database`\
-**Database system:** MySQL\
-**SQL script:** `Ecommerce_SQL_Analysis.sql`
